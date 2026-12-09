@@ -6,6 +6,6 @@ target/
 *.jar
 *.log
 
-# Carpetas de exámenes (no subir a GitHub)
+# Carpetas de exámenes 
 26-27_examen ev1/
 26-27-recuperación ev1/
